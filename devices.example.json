@@ -1,0 +1,23 @@
+{
+  "readme": "Copy of the template. Put real details in devices.json, which git ignores. A device with blank details runs as a demo. See README.md, 'Your devices'.",
+  "demo": "auto",
+  "scan": { "auto": true, "every_s": 120 },
+  "devices": {
+    "tv": { "name": "Living room TV", "type": "bravia", "host": "", "psk": "", "mac": "" },
+    "desk": { "name": "Desk lamp", "type": "hue", "host": "", "key": "", "light": "1" },
+    "ceiling": { "name": "Ceiling", "type": "home_assistant", "url": "", "token": "", "entity": "light.ceiling" },
+    "fan": { "name": "Fan plug", "type": "tuya", "host": "", "device_id": "", "local_key": "", "version": 3.3, "plug": true },
+    "tower": { "name": "Tower PC", "type": "computer", "mac": "", "host": "" }
+  },
+  "scenes": {
+    "Coding": { "desk": { "on": true, "brightness": 85 }, "ceiling": { "on": true, "brightness": 45 }, "tv": { "on": false } },
+    "Cinema": { "desk": { "on": false }, "ceiling": { "on": true, "brightness": 8 }, "tv": { "on": true, "volume": 28 } },
+    "Night": { "desk": { "on": true, "brightness": 12 }, "ceiling": { "on": false }, "fan": { "on": true }, "tv": { "on": false } }
+  },
+  "apps": [
+    { "name": "Explorer", "run": "explorer.exe" },
+    { "name": "Terminal", "run": "wt.exe" },
+    { "name": "Settings", "run": "ms-settings:" }
+  ],
+  "assistant": { "model": "", "hotkey": "Ctrl+Alt+A" }
+}

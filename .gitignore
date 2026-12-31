@@ -1,0 +1,38 @@
+# --- Secrets and local network details: never commit ---
+# devices.json holds real TV / smart-device IPs, MACs and pre-shared keys.
+# Only the placeholder template (devices.example.json) belongs in git.
+devices.json
+devices.*.json
+!devices.example.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Python sidecar ---
+.venv/
+sidecar/models/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# --- Frontend ---
+node_modules/
+dist/
+*.tsbuildinfo
+
+# --- Tauri / Rust ---
+src-tauri/target/
+src-tauri/gen/
+
+# --- Runtime ---
+logs/
+*.log
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
